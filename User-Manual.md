@@ -1,0 +1,1 @@
+[Click here for view manual](https://www.dropbox.com/s/yx0d0tepl7pta6r/USER%20MANUAL.pdf?dl=0)
