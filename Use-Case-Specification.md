@@ -1,0 +1,1 @@
+[Click here to Use Case Specification](https://github.com/STIW2024/Green-Online-Store-GOS-/blob/master/USE%20CASE%20SPECIFICATION.pdf)
