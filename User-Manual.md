@@ -1,1 +1,1 @@
-[Click here for view manual](https://www.dropbox.com/s/yx0d0tepl7pta6r/USER%20MANUAL.pdf?dl=0)
+[Click here for view manual](https://github.com/STIW2024/Green-Online-Store-GOS-/blob/master/USER%20MANUAL.pdf)
