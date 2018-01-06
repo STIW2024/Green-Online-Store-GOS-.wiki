@@ -1,1 +1,7 @@
 WELCOME TO GREEN ONLINE STORE (GOS)
+
+|Name|Matric|
+| ------------------------- | ------ |
+| HASYRAN EZZAT BIN HARUN | 248112 |
+| ARIFF AFIF ABD AZIZ | 246624 |
+| MOHD AFIQ FIKRI BIN ZANAWI | 246974 |
